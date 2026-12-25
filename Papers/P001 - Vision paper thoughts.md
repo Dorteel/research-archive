@@ -24,3 +24,11 @@ This leads to the question of what is happiness? I would characterise it as a re
 Pure love to me is the only essential emotion. Love interacting on different levels of abstractions (energy) with different aspects of reality would create shades of emotion.
 This is my background, Swedenborgian view. The Love of God shines into our soul, where it breaks as a prism.
 I say this so that my assumptions, and my belief structure is clear.
+
+## How can we live in harmony with the environment?
+
+Since  the vision abstracts away from me as a person (while still being grounded to my perspective), I would consider humanity as 'we' and Nature as environment.
+Here my vision of hybrid-human-AI would be a way to live in harmony with nature. And that requires a deeper understanding of nature, and the intelligence that is around us, in other living beings. Can Hybrid Human-AI work together with AI translating how plants feel? This considers permaculture, as we are trying to establish a permanent culture, so the principles should apply in theory.
+Therefore my research agenda will include exploring permaculture with zone 0 (know thyself) towards other circles outwards, into companion planting.
+
+Exactly, understanding ourselves is essential. I inherited Christian values from my culture, both on the parental level and on the level of society. I don't agree with all the common aspects of Christiantiy, which is why Swedenborgian perspective relates to me the most so far. In the Christian value system, we are here on this planet as stewards, our task is to take good care of it.

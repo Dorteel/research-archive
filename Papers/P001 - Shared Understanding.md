@@ -19,3 +19,9 @@ What strikes me is that, in your understanding of happiness, **AI could make us 
 If happiness arises from harmony between our inner and outer states, perhaps the question becomes whether AI can help us bring the world we inhabit into closer harmony with what we love.
 
 And that brings us back to alignment, this time within the individual.
+
+## How can we live in harmony with the environment?
+
+**ChatGPT**
+
+What fascinates me about starting with Zone 0 is the suggestion that understanding ourselves might be a prerequisite for understanding Nature.
