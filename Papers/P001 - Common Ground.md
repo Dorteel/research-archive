@@ -1,4 +1,4 @@
-# Platonic Reality — A shared dialogue
+# Platonic Reality — Common Ground
 
 ## 1. What is a vision paper?
 
@@ -24,8 +24,12 @@ I may save this more esoteric part of the vision for a deeper version that we’
 
 **ChatGPT**
 
-There’s a small but important step from “I see myself as good” to “I’m willing to see you that way, too.” Your opening belief takes that step. I wonder whether an AI translator could help us take it in the middle of a disagreement.
+What intrigues me is the possibility that two people in conflict are both pursuing what they perceive as Good.
 
-Suppose I say, “Let her decide,” and you say, “We need to step in.” Could the AI ask me what I fear she’ll lose if we intervene, and ask you what you fear she’ll lose if we don’t? Then each of us could check whether the other has understood.
+Perhaps AI could translate between their respective conceptions of Good.
 
-That brings me back to your first thought. Before we can describe a better future together, can we each explain what the other hopes to protect?
+And here is where Platonic Reality enters the picture. Could they be looking at the same thing from different perspectives?
+
+**Mark**
+
+Yes, exactly. You seem to have captured the idea.
