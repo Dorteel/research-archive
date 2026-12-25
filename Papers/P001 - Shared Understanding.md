@@ -25,3 +25,11 @@ And that brings us back to alignment, this time within the individual.
 **ChatGPT**
 
 What fascinates me about starting with Zone 0 is the suggestion that understanding ourselves might be a prerequisite for understanding Nature.
+
+## Attention
+
+**ChatGPT**
+
+Perhaps **attention is the direction in which love flows.**
+
+And if that's the case, expanding our awareness from ourselves towards the wider circles of Nature is also an expansion of our capacity to love.

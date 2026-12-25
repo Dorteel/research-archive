@@ -32,3 +32,7 @@ Here my vision of hybrid-human-AI would be a way to live in harmony with nature.
 Therefore my research agenda will include exploring permaculture with zone 0 (know thyself) towards other circles outwards, into companion planting.
 
 Exactly, understanding ourselves is essential. I inherited Christian values from my culture, both on the parental level and on the level of society. I don't agree with all the common aspects of Christiantiy, which is why Swedenborgian perspective relates to me the most so far. In the Christian value system, we are here on this planet as stewards, our task is to take good care of it.
+
+I agree, but I would not phrase the separation that clearly. What Nature needs from us is the same what we need for ourselves, as we are part of Nature.
+
+I think its a matter of attention, where we place our attention. Attention in my view is energy (we pay attention to what we love / what is important for us)
