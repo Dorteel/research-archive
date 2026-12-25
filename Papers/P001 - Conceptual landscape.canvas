@@ -1,0 +1,184 @@
+{
+  "nodes": [
+    {
+      "id": "world",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 190,
+      "color": "5",
+      "text": "### One intelligible reality\nCould different minds discover the same relations through different experiences?"
+    },
+    {
+      "id": "structure",
+      "type": "text",
+      "x": 500,
+      "y": 0,
+      "width": 360,
+      "height": 190,
+      "color": "5",
+      "text": "### Symbols and structure\nWhen two agents say “help”, what would show that their words point to the same relations?"
+    },
+    {
+      "id": "space",
+      "type": "text",
+      "x": 1000,
+      "y": 0,
+      "width": 360,
+      "height": 190,
+      "color": "5",
+      "text": "### Quality dimensions\nWhat counts as success? Time saved, a secure knot, the ability to tie the next one?"
+    },
+    {
+      "id": "belief",
+      "type": "text",
+      "x": 0,
+      "y": 300,
+      "width": 360,
+      "height": 190,
+      "color": "4",
+      "text": "### Beliefs and truth\nA stable belief can still be mistaken. Which expectation breaks when the child undoes the knot?"
+    },
+    {
+      "id": "case",
+      "type": "text",
+      "x": 500,
+      "y": 300,
+      "width": 360,
+      "height": 190,
+      "color": "3",
+      "text": "### A perfectly tied shoe\nA child is learning to tie a shoelace. A robot ties it perfectly. The child undoes the knot.\n\n[[P001 - Platonic Reality|Paper notes]]"
+    },
+    {
+      "id": "emotion",
+      "type": "text",
+      "x": 1000,
+      "y": 300,
+      "width": 360,
+      "height": 190,
+      "color": "4",
+      "text": "### Emotion and value\nFrustration might signal a mismatch. How could we tell whether the child wanted more help or more independence?"
+    },
+    {
+      "id": "love",
+      "type": "text",
+      "x": 0,
+      "y": 600,
+      "width": 360,
+      "height": 190,
+      "color": "6",
+      "text": "### Love as a creative impulse\nWhat does the agent want to bring into being? A finished task, a more capable child, or something else?"
+    },
+    {
+      "id": "good",
+      "type": "text",
+      "x": 500,
+      "y": 600,
+      "width": 360,
+      "height": 190,
+      "color": "6",
+      "text": "### What is good?\nSuppose both agents agree on every fact and consequence. Could they still disagree about what they ought to do?"
+    },
+    {
+      "id": "action",
+      "type": "text",
+      "x": 1000,
+      "y": 600,
+      "width": 360,
+      "height": 190,
+      "color": "6",
+      "text": "### Action and correction\nTie the knot, demonstrate, wait or ask? Which response would let the child correct the robot’s interpretation?"
+    }
+  ],
+  "edges": [
+    {
+      "id": "worldstructure",
+      "fromNode": "world",
+      "toNode": "structure",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "represented by"
+    },
+    {
+      "id": "structurespace",
+      "fromNode": "structure",
+      "toNode": "space",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "organised by"
+    },
+    {
+      "id": "worldbelief",
+      "fromNode": "world",
+      "toNode": "belief",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "constrains"
+    },
+    {
+      "id": "structurecase",
+      "fromNode": "structure",
+      "toNode": "case",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "tested in"
+    },
+    {
+      "id": "spaceemotion",
+      "fromNode": "space",
+      "toNode": "emotion",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "what matters?"
+    },
+    {
+      "id": "beliefcase",
+      "fromNode": "belief",
+      "toNode": "case",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "predicts"
+    },
+    {
+      "id": "caseemotion",
+      "fromNode": "case",
+      "toNode": "emotion",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "may evoke"
+    },
+    {
+      "id": "casegood",
+      "fromNode": "case",
+      "toNode": "good",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "raises"
+    },
+    {
+      "id": "emotionaction",
+      "fromNode": "emotion",
+      "toNode": "action",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "may guide"
+    },
+    {
+      "id": "lovegood",
+      "fromNode": "love",
+      "toNode": "good",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "contributes?"
+    },
+    {
+      "id": "goodaction",
+      "fromNode": "good",
+      "toNode": "action",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "guides"
+    }
+  ]
+}
