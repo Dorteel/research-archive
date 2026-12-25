@@ -36,3 +36,7 @@ Exactly, understanding ourselves is essential. I inherited Christian values from
 I agree, but I would not phrase the separation that clearly. What Nature needs from us is the same what we need for ourselves, as we are part of Nature.
 
 I think its a matter of attention, where we place our attention. Attention in my view is energy (we pay attention to what we love / what is important for us)
+
+## Subjective Experience Engineering
+
+As a final thought, I would like to propose Subjective Experience Engineering as the idea to continue on. I think people talking with AI could lead to a rabbit hole of self-confirmation, but I think this does not make the basic idea invalid. The question is how to mitigate the danger of this self-reinforcing loop people can end up in? Maybe How to link it to a shared common ground?
