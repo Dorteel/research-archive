@@ -15,3 +15,12 @@ What would make a good vision paper is to take a problematic future state, state
 I believe all humans are good. This aligns with the views most people have of themselselves, so this creates an initial alginment. But "What is Good" becomes an essential question. How do you represent The Knowledge of Good and Evil?
 
 This is the esoteric part of the vision, might not be included in the final paper, but in a deeper version that will still be compiled but kept unpublished.
+
+## "Can AI make us happy?"
+
+It can make us "smarter" as in with more capability to understand and to be more productive (the question whether we are really getting smarter should be debated).
+Can it make us happier?
+This leads to the question of what is happiness? I would characterise it as a relational emotion, where harmony exists between the inner and outer states, to me it is an element, a manifestation of love.
+Pure love to me is the only essential emotion. Love interacting on different levels of abstractions (energy) with different aspects of reality would create shades of emotion.
+This is my background, Swedenborgian view. The Love of God shines into our soul, where it breaks as a prism.
+I say this so that my assumptions, and my belief structure is clear.

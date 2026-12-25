@@ -9,3 +9,13 @@ What intrigues me is the possibility that two people in conflict are both pursui
 Perhaps AI could translate between their respective conceptions of Good.
 
 And here is where Platonic Reality enters the picture. Could they be looking at the same thing from different perspectives?
+
+## Can AI make us happy?
+
+**ChatGPT**
+
+What strikes me is that, in your understanding of happiness, **AI could make us infinitely more capable while leaving us profoundly unhappy.**
+
+If happiness arises from harmony between our inner and outer states, perhaps the question becomes whether AI can help us bring the world we inhabit into closer harmony with what we love.
+
+And that brings us back to alignment, this time within the individual.
